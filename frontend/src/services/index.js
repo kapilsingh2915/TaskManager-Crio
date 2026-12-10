@@ -1,4 +1,4 @@
-const DEFAULT_API_URL = 'http://localhost:8082';
+const DEFAULT_API_URL = 'https://task-manager-backend-0z0r.onrender.com';
 const API_URL = (process.env.REACT_APP_API_URL || DEFAULT_API_URL).replace(/\/+$/, '');
 
 export async function fetchTasksService() {
